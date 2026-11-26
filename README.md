@@ -1,4 +1,4 @@
-# date-tool-mcp
+# time-tool-mcp
 
 一个极简的 [MCP (Model Context Protocol)](https://modelcontextprotocol.io) 服务器，基于 [FastMCP](https://github.com/modelcontextprotocol/python-sdk) 构建，为大模型提供获取**当前日期**的能力。
 
