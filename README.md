@@ -46,7 +46,7 @@ npx @modelcontextprotocol/inspector python server.py
 ```json
 {
   "mcpServers": {
-    "date-tool-mcp": {
+    "time-tool-mcp": {
       "command": "python",
       "args": ["/path/to/time_tool_mcp/server.py"]
     }

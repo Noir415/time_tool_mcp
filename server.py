@@ -2,7 +2,7 @@ from datetime import datetime
 
 from mcp.server.fastmcp import FastMCP
 
-mcp = FastMCP("date-tool-mcp")
+mcp = FastMCP("time-tool-mcp")
 
 @mcp.tool()
 def get_today() -> str:
